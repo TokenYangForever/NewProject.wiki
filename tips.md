@@ -14,6 +14,13 @@ document.querySelector('#second input').onkeydown = function() {
   document.querySelector('#second span').innerHTML = document.querySelector('#second input').value; }, 0);
 }; `
 
-* 5.js文件加载阻塞dom问题(js文件引用一般放在底部)
-async：使用async属性表示当前脚本不必等待其他脚本，也不必阻塞文档呈现，不能保证按照它们在页面中出现的顺序执行（异步脚本）
+* 5.js文件加载阻塞dom问题(js文件引用一般放在底部)<br>
+async：使用async属性表示当前脚本不必等待其他脚本，也不必阻塞文档呈现，不能保证按照它们在页面中出现的顺序执行（异步脚本）<br>
 defer：使用defer属性可以让脚本在文档完全呈现之后再执行，延迟脚本总是按照它们的顺序执行（延迟脚本）
+
+* 6.使用节流函数进行性能优化<br>
+如果直接将函数绑定在scroll事件上，当页面滚动时，函数会被高频触发，这非常影响浏览器的性能。
+
+* 7.requestAnimationFrame 是专门为实现高性能的帧动画而设计的一个API<br>
+setInterval、setTimeout是开发者主动要求浏览器去绘制，但是由于种种问题，浏览器可能会漏掉部分命令<br>
+requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知道，通过requestAnimationFrame 告诉开发者，这样就不会出现重复绘制丢失的问题了
