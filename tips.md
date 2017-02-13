@@ -14,3 +14,6 @@ document.querySelector('#second input').onkeydown = function() {
   document.querySelector('#second span').innerHTML = document.querySelector('#second input').value; }, 0);
 }; `
 
+* 5.js文件加载阻塞dom问题(js文件引用一般放在底部)
+async：使用async属性表示当前脚本不必等待其他脚本，也不必阻塞文档呈现，不能保证按照它们在页面中出现的顺序执行（异步脚本）
+defer：使用defer属性可以让脚本在文档完全呈现之后再执行，延迟脚本总是按照它们的顺序执行（延迟脚本）
