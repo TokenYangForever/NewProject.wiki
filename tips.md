@@ -24,3 +24,5 @@ defer：使用defer属性可以让脚本在文档完全呈现之后再执行，�
 * 7.requestAnimationFrame 是专门为实现高性能的帧动画而设计的一个API<br>
 setInterval、setTimeout是开发者主动要求浏览器去绘制，但是由于种种问题，浏览器可能会漏掉部分命令<br>
 requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知道，通过requestAnimationFrame 告诉开发者，这样就不会出现重复绘制丢失的问题了
+
+* 8.localStorage/sessionStorage的区别只在于时效，sessionStorage关闭浏览器后消失
