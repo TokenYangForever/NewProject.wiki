@@ -26,3 +26,6 @@ setInterval、setTimeout是开发者主动要求浏览器去绘制，但是由�
 requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知道，通过requestAnimationFrame 告诉开发者，这样就不会出现重复绘制丢失的问题了
 
 * 8.localStorage/sessionStorage的区别只在于时效，sessionStorage关闭浏览器后消失
+
+* 9.Javascript两种模块规范：CommonJS和AMD。<br>
+
