@@ -27,7 +27,7 @@ requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知�
 
 * 8.localStorage/sessionStorage的区别只在于时效，sessionStorage关闭浏览器后消失
 
-* 9.Javascript两种模块规范：CommonJS和AMD。<br>
+* 9.Javascript模块化规范：CommonJS、AMD、CMD。ES6模块化（import关键字）<br>
 
 * 10.为了防止误操作，移动端iOS操作系统针对原生click事件做了300ms的延迟，这在一定程度上影响了我们的使用体验。<br>
  1）使用zepto的tap事件（会产生点击穿透的bug）2）使用FastClick插件解决
