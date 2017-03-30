@@ -39,3 +39,5 @@ requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知�
 
 * 13.location.reload()在安卓微信上无效<br>
   会读取缓存，window.location.href = window.location.href+"&timestamp="+new Date().getTime()
+
+* 14.Vue vue 需要在完成渲染数据后，立即执行的代码要放在Vue.nextTick里
