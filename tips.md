@@ -34,7 +34,8 @@ requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知�
 
 * 11.Array.prototype.slice.call（arguments）//将类数组对象转化为数组<br>
 
-* 12.百度统计 添加到页面跳转时无效
+* 12.百度统计 添加到页面跳转时无效<br>
+     还是百度统计 项目上新建一个页面时候，要注册配置页面Id，添加统计代码
 
 * 13.location.reload()在安卓微信上无效<br>
   会读取缓存，window.location.href = window.location.href+"&timestamp="+new Date().getTime()
