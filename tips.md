@@ -41,3 +41,5 @@ requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知�
   会读取缓存，window.location.href = window.location.href+"&timestamp="+new Date().getTime()
 
 * 14.Vue vue 需要在完成渲染数据后，立即执行的代码要放在Vue.nextTick里
+
+* 15. 如果你在你的应用程序中使用JSON.parse，建议你一定要进行错误处理。未处理的JSON.parse错误就像一个定时炸弹。不要假设你接收到的JSON对象是完全有效的。
