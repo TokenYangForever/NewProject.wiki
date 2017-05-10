@@ -42,3 +42,7 @@ requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知�
 * 17.style scoped 使样式只作用于当前模块;模块化的文件最后一行加换行符
 
 * 18.RegExp 每当产生一个带括号的成功匹配时，$1...$9 属性的值就被修改。可以在一个正则表达式模式中指定任意多个带括号的子匹配，但只能存储最新的九个。
+
+* 19.MutationObserver 监听DOM树变化<br>
+`var observer = new MutationObserver(nextTickHandler);
+observer.observe(Domnode,option)`
