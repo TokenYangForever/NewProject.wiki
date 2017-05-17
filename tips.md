@@ -46,3 +46,7 @@ requestAnimationFrame 就是浏览器什么要开始绘制了浏览器自己知�
 * 19.MutationObserver 监听DOM树变化<br>
 `var observer = new MutationObserver(nextTickHandler);
 observer.observe(Domnode,option)`
+
+* 20.使用v-for的时候，一定要注明唯一的key键值.父组件动态绑定数据给子组件时，一定要确保数据已经get到了，再mouted子组件
+
+* 21.用foreach无法跳出循环
